@@ -21,9 +21,8 @@ import {
 	renderToString,
 	generateHydrationScript,
 	HydrationScript,
-	NoHydration,
-	Hydration,
 } from '@solidjs/web'
+import { Hydration, NoHydration } from 'solid-js'
 
 import type { Spec } from './tree'
 
